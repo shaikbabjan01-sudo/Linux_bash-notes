@@ -1,6 +1,6 @@
 # Linux Bash Notes
 
-This repository contains my Linux commands, Bash basics, and DevOps Practice
+This repository contains my Linux commands, Bash basics, and DevOps Practice notes
 
 ## Linux Commands
 - pwd
